@@ -1,0 +1,5 @@
+numpy
+matplotlib
+Pillow
+# torch 為 Ep02 正式訓練建議依賴（Google Colab 內建，本機可自行安裝）
+# torch

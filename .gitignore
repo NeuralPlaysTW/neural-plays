@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 訓練輸出（本機/Colab 跑出來的結果不進 repo）
+*_out/
+runs/
+smoke/
+*.zip
+replay.json
+metrics.csv
+champion_weights.json
+learning_curve.png
+
+# 渲染輸出
+preview/
+*.mp4
+*.mov
+frames/
+
+# 系統/編輯器
+.DS_Store
+.vscode/
+.idea/
+*.log
