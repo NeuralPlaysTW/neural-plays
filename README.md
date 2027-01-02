@@ -13,7 +13,7 @@ YouTube 頻道「神經網路自己玩」的公開程式碼。
 |---|---|---|---|---|
 | Ep01 | 飛鳥過管 | 遺傳演化（NEAT-like） | [`episodes/ep01-flappy/train.py`](episodes/ep01-flappy/train.py) | [YouTube](https://youtu.be/SD7ZYcWOMeo) |
 | Ep02 | 貪食蛇 | DQN | [`episodes/ep02-snake/train.py`](episodes/ep02-snake/train.py) | [YouTube](https://youtu.be/caA2Zl8MDAg) |
-| Ep03 | 跑酷小恐龍 | 遺傳演化 MLP（三段式） | [`episodes/ep03-dino/train.py`](episodes/ep03-dino/train.py) | 待補 |
+| Ep03 | 跑酷小恐龍 | 遺傳演化 MLP（三段式） | [`episodes/ep03-dino/train.py`](episodes/ep03-dino/train.py) | [YouTube](https://youtu.be/bv2xWLKk6ys) |
 
 之後每一集都會在 `episodes/` 下新增一個資料夾，並更新這張表。
 
