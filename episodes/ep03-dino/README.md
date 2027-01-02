@@ -24,4 +24,4 @@ Google Colab：上傳 `train.py` 後執行
 （只需要 numpy，Colab 內建）。輸出 `training_log.json`（三段歷史與驗收）、
 `replay_stageA/B/C.json`、`champion.npz`。
 
-影片連結：待補。
+影片連結：https://youtu.be/bv2xWLKk6ys
